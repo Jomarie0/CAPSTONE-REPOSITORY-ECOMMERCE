@@ -5,7 +5,7 @@
 ### 1. Clone the Repository and Install Dependencies
 ```bash
 git clone https://github.com/Jomarie0/CAPSTONE-REPOSITORY-ECOMMERCE.git
-cd E-Commerce-Website
+cd CAPSTONE-REPOSITORY-ECOMMERCE
 
 # On Windows
 python -m venv venv
