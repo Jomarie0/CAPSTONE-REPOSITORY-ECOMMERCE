@@ -4,7 +4,7 @@
 
 ### 1. Clone the Repository and Install Dependencies
 ```bash
-git clone https://github.com/Jomarie0/E-COMMERCE-SUPPLYTRACK.git
+git clone https://github.com/Jomarie0/CAPSTONE-REPOSITORY-ECOMMERCE.git
 cd E-Commerce-Website
 
 # On Windows
@@ -27,7 +27,7 @@ python manage.py runserver
 ## Git Requirements
 1. Clone Project
 ```bash
-git clone https://github.com/Jomarie0/E-COMMERCE-SUPPLYTRACK.git
+git clone https://github.com/Jomarie0/CAPSTONE-REPOSITORY-ECOMMERCE.git
 ```
 
 2. Push Code
